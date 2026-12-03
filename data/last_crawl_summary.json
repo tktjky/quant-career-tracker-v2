@@ -1,12 +1,12 @@
 {
-  "crawl_timestamp": "2026-12-02T14:43:30.533769",
-  "duration_seconds": 38.042325,
+  "crawl_timestamp": "2026-12-03T19:10:03.661675",
+  "duration_seconds": 38.973429,
   "diff_stats": {
-    "total_active_scraped": 905,
-    "new_openings": 20,
-    "retained_active": 885,
+    "total_active_scraped": 935,
+    "new_openings": 12,
+    "retained_active": 923,
     "newly_closed": 26,
-    "total_tracked_all_time": 2069
+    "total_tracked_all_time": 2081
   },
   "top_matches": [
     {
@@ -38,6 +38,34 @@
       "url": "https://careers.societegenerale.com/"
     },
     {
+      "firm": "TD Securities",
+      "title": "Applied Machine Learning Scientist I ATH# 5645 (Tabular Deep Learning Model Validation)",
+      "location": "Toronto, Ontario",
+      "score": 100,
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Applied-Machine-Learning-Scientist-I-ATH--5645--Tabular-Deep-Learning-Model-Validation-_R_1514923"
+    },
+    {
+      "firm": "TD Securities",
+      "title": "Machine Learning Engineer",
+      "location": "Toronto, Ontario",
+      "score": 100,
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Machine-Learning-Engineer_R_1431479"
+    },
+    {
+      "firm": "TD Securities",
+      "title": "Machine Learning Engineer II",
+      "location": "Toronto, Ontario",
+      "score": 100,
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Machine-Learning-Engineer-II_R_1518866"
+    },
+    {
+      "firm": "TD Securities",
+      "title": "Machine Learning Engineer I",
+      "location": "Toronto, Ontario",
+      "score": 100,
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Machine-Learning-Engineer-I_R_1524380"
+    },
+    {
       "firm": "Meta",
       "title": "Machine Learning Engineer - Ranking & Distributed Recommendation Graphs",
       "location": "New York, NY / Menlo Park, CA",
@@ -50,34 +78,6 @@
       "location": "New York, NY / Amsterdam",
       "score": 100,
       "url": "https://www.alloptions.nl/careers/"
-    },
-    {
-      "firm": "Quantitative Brokers",
-      "title": "Quantitative Trading Analyst - Algorithmic Execution & Market Microstructure",
-      "location": "New York, NY",
-      "score": 100,
-      "url": "https://www.quantitativebrokers.com/careers"
-    },
-    {
-      "firm": "Ellington Management Group",
-      "title": "Quantitative Research Analyst - Structured Credit & Mortgage Derivatives",
-      "location": "Old Greenwich, CT / New York, NY",
-      "score": 100,
-      "url": "https://www.ellington.com/careers"
-    },
-    {
-      "firm": "Brevan Howard",
-      "title": "Quantitative Trader / Researcher - Systematic Rates & Macro (2027 Start)",
-      "location": "New York, NY / Geneva",
-      "score": 100,
-      "url": "https://www.brevanhoward.com/careers/"
-    },
-    {
-      "firm": "Netflix",
-      "title": "Machine Learning Engineer (L4/L5) - Studio Media Algorithms",
-      "location": "Los Angeles,California,United States of America",
-      "score": 100,
-      "url": "https://explore.jobs.netflix.net/careers/job/790319186617"
     }
   ]
 }
