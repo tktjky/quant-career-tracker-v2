@@ -1,12 +1,12 @@
 {
-  "crawl_timestamp": "2026-12-03T19:10:03.661675",
-  "duration_seconds": 38.973429,
+  "crawl_timestamp": "2026-12-04T14:08:56.379965",
+  "duration_seconds": 39.97329,
   "diff_stats": {
-    "total_active_scraped": 935,
-    "new_openings": 12,
-    "retained_active": 923,
-    "newly_closed": 26,
-    "total_tracked_all_time": 2081
+    "total_active_scraped": 913,
+    "new_openings": 8,
+    "retained_active": 905,
+    "newly_closed": 7,
+    "total_tracked_all_time": 2089
   },
   "top_matches": [
     {
@@ -39,13 +39,6 @@
     },
     {
       "firm": "TD Securities",
-      "title": "Applied Machine Learning Scientist I ATH# 5645 (Tabular Deep Learning Model Validation)",
-      "location": "Toronto, Ontario",
-      "score": 100,
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Applied-Machine-Learning-Scientist-I-ATH--5645--Tabular-Deep-Learning-Model-Validation-_R_1514923"
-    },
-    {
-      "firm": "TD Securities",
       "title": "Machine Learning Engineer",
       "location": "Toronto, Ontario",
       "score": 100,
@@ -60,10 +53,10 @@
     },
     {
       "firm": "TD Securities",
-      "title": "Machine Learning Engineer I",
+      "title": "Applied Machine Learning Scientist I ATH# 5645 (Tabular Deep Learning Model Validation)",
       "location": "Toronto, Ontario",
       "score": 100,
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Machine-Learning-Engineer-I_R_1524380"
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Applied-Machine-Learning-Scientist-I-ATH--5645--Tabular-Deep-Learning-Model-Validation-_R_1514923"
     },
     {
       "firm": "Meta",
@@ -78,6 +71,13 @@
       "location": "New York, NY / Amsterdam",
       "score": 100,
       "url": "https://www.alloptions.nl/careers/"
+    },
+    {
+      "firm": "Quantitative Brokers",
+      "title": "Quantitative Trading Analyst - Algorithmic Execution & Market Microstructure",
+      "location": "New York, NY",
+      "score": 100,
+      "url": "https://www.quantitativebrokers.com/careers"
     }
   ]
 }
