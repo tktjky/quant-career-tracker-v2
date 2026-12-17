@@ -1,12 +1,12 @@
 {
-  "crawl_timestamp": "2026-12-16T23:38:38.931997",
-  "duration_seconds": 23.631513,
+  "crawl_timestamp": "2026-12-17T12:03:05.086193",
+  "duration_seconds": 27.910131,
   "diff_stats": {
-    "total_active_scraped": 880,
-    "new_openings": 11,
-    "retained_active": 869,
-    "newly_closed": 8,
-    "total_tracked_all_time": 2195
+    "total_active_scraped": 885,
+    "new_openings": 4,
+    "retained_active": 881,
+    "newly_closed": 6,
+    "total_tracked_all_time": 2199
   },
   "top_matches": [
     {
