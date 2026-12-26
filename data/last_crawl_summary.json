@@ -1,12 +1,12 @@
 {
-  "crawl_timestamp": "2026-12-25T22:18:10.488899",
-  "duration_seconds": 68.129972,
+  "crawl_timestamp": "2026-12-26T12:06:00.601914",
+  "duration_seconds": 63.004658,
   "diff_stats": {
-    "total_active_scraped": 847,
-    "new_openings": 2,
-    "retained_active": 845,
-    "newly_closed": 5,
-    "total_tracked_all_time": 2263
+    "total_active_scraped": 853,
+    "new_openings": 1,
+    "retained_active": 852,
+    "newly_closed": 28,
+    "total_tracked_all_time": 2264
   },
   "top_matches": [
     {
@@ -45,27 +45,6 @@
       "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Applied-Machine-Learning-Scientist-I-ATH--5645--Tabular-Deep-Learning-Model-Validation-_R_1514923"
     },
     {
-      "firm": "TD Securities",
-      "title": "Machine Learning Engineer",
-      "location": "Toronto, Ontario",
-      "score": 100,
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Machine-Learning-Engineer_R_1431479"
-    },
-    {
-      "firm": "TD Securities",
-      "title": "Machine Learning Engineer II",
-      "location": "Toronto, Ontario",
-      "score": 100,
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Machine-Learning-Engineer-II_R_1518866"
-    },
-    {
-      "firm": "TD Securities",
-      "title": "Machine Learning Engineer II - Generative & Agentic AI",
-      "location": "Toronto, Ontario",
-      "score": 100,
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Machine-Learning-Engineer-II---Generative---Agentic-AI_R_1524297"
-    },
-    {
       "firm": "Meta",
       "title": "Machine Learning Engineer - Ranking & Distributed Recommendation Graphs",
       "location": "New York, NY / Menlo Park, CA",
@@ -78,6 +57,27 @@
       "location": "New York, NY / Amsterdam",
       "score": 100,
       "url": "https://www.alloptions.nl/careers/"
+    },
+    {
+      "firm": "Quantitative Brokers",
+      "title": "Quantitative Trading Analyst - Algorithmic Execution & Market Microstructure",
+      "location": "New York, NY",
+      "score": 100,
+      "url": "https://www.quantitativebrokers.com/careers"
+    },
+    {
+      "firm": "Ellington Management Group",
+      "title": "Quantitative Research Analyst - Structured Credit & Mortgage Derivatives",
+      "location": "Old Greenwich, CT / New York, NY",
+      "score": 100,
+      "url": "https://www.ellington.com/careers"
+    },
+    {
+      "firm": "Brevan Howard",
+      "title": "Quantitative Trader / Researcher - Systematic Rates & Macro (2027 Start)",
+      "location": "New York, NY / Geneva",
+      "score": 100,
+      "url": "https://www.brevanhoward.com/careers/"
     }
   ]
 }
