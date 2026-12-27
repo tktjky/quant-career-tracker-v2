@@ -1354,7 +1354,7 @@
     "status": "UNCRAWLABLE_PORTAL_ONLY",
     "method": "Direct Portal Monitored",
     "ats": "custom",
-    "reason": "Custom Portal / Off-Cycle (No Public ATS API Discovered)"
+    "reason": "Cloudflare / Bot Protection (HTTP 403 Challenge)"
   },
   "Global AI": {
     "firm_name": "Global AI",
@@ -1678,8 +1678,8 @@
     "industry_sector": "Other",
     "status": "UNCRAWLABLE_PORTAL_ONLY",
     "method": "Direct Portal Monitored",
-    "ats": "custom",
-    "reason": "Access Restricted (SSLError)"
+    "ats": "taleo",
+    "reason": "Enterprise Taleo / Oracle HCM Portal"
   },
   "Kernal Trading Technologies": {
     "firm_name": "Kernal Trading Technologies",
